@@ -1,0 +1,9 @@
+index,question_id,dataset,strategy,repetition,seed,valid,correct,on_time,timely_correct,false_consensus,latency_ms
+000001,"math-1","V4-Sanity",V3_STATIC_THRESHOLD,1,42,true,true,true,true,false,22128
+000002,"math-1","V4-Sanity",VERIFIED,1,42,true,true,true,true,false,8866
+000003,"math-1","V4-Sanity",V3_ADAPTIVE_DEBATE,1,42,true,true,true,true,false,21867
+000004,"math-1","V4-Sanity",V3_SINGLE_AGENT,1,42,true,true,true,true,false,11114
+000005,"math-1","V4-Sanity",V3_FIXED_DEBATE,1,42,false,false,false,false,false,30028
+000006,"math-1","V4-Sanity",SINGLE,1,42,false,false,true,false,false,26903
+000007,"math-1","V4-Sanity",ADAPTIVE,1,42,false,false,true,false,false,5329
+000008,"math-1","V4-Sanity",SEQUENTIAL,1,42,false,false,true,false,false,26930

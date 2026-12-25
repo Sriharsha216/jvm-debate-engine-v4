@@ -1,0 +1,136 @@
+{
+  "question": "A heap requires unique keys",
+  "trace": {
+    "id": "cc9c5be6-6a3f-47b9-b338-522419b43957",
+    "mode": "LIVE",
+    "policy": "VERIFIED",
+    "type": "CLAIM",
+    "answer": "",
+    "key": "",
+    "status": "ABSTAIN_CONTRADICTED",
+    "consensus": "MAJORITY",
+    "evidence": "Min-heap [1, 3, 2, 3] has two 3s and each parent is at most its children.",
+    "evidenceSource": "https://docs.python.org/3/library/heapq.html",
+    "evidenceStatus": "CONTRADICTED",
+    "sameModel": false,
+    "firstUsableMs": 8433,
+    "elapsedMs": 10492,
+    "onTime": true,
+    "reservedTokens": 234,
+    "knownTokens": 36,
+    "allCountsKnown": true,
+    "features": [
+      1.0,
+      0.0,
+      0.054,
+      0.02,
+      1.0,
+      0.08853333333333334
+    ],
+    "calls": [
+      {
+        "role": "proposer",
+        "model": "qwen2.5:0.5b",
+        "status": "COMPLETE",
+        "text": "UNKNOWN",
+        "key": "",
+        "startMs": 72,
+        "durationMs": 5312,
+        "inputTokens": 52,
+        "outputTokens": 10,
+        "reserved": 106,
+        "detail": "Schema checked"
+      },
+      {
+        "role": "independent",
+        "model": "smollm2:135m",
+        "status": "COMPLETE",
+        "text": "TRUE",
+        "key": "TRUE",
+        "startMs": 5401,
+        "durationMs": 3032,
+        "inputTokens": 59,
+        "outputTokens": 13,
+        "reserved": 64,
+        "detail": "Schema checked"
+      },
+      {
+        "role": "critic",
+        "model": "smollm2:135m",
+        "status": "COMPLETE",
+        "text": "TRUE",
+        "key": "TRUE",
+        "startMs": 5407,
+        "durationMs": 5037,
+        "inputTokens": 71,
+        "outputTokens": 13,
+        "reserved": 64,
+        "detail": "Schema checked"
+      }
+    ],
+    "decisions": [
+      {
+        "role": "proposer",
+        "admitted": true,
+        "reason": "ADMITTED",
+        "forecastMs": 25000.0,
+        "remainingMs": 59969,
+        "utility": 1.0
+      },
+      {
+        "role": "reviews",
+        "admitted": true,
+        "reason": "ADMITTED",
+        "forecastMs": 50000.0,
+        "remainingMs": 54614,
+        "utility": 0.5775822929541271
+      }
+    ],
+    "startResources": {
+      "availableMiB": 7887,
+      "containerMiB": -1,
+      "heapRatio": 0.05105467140674591,
+      "ollamaRssMiB": 29,
+      "systemCpu": 0.0,
+      "pressure": "NORMAL"
+    },
+    "endResources": {
+      "availableMiB": 6854,
+      "containerMiB": -1,
+      "heapRatio": 0.08035154640674591,
+      "ollamaRssMiB": 1088,
+      "systemCpu": 0.326530612244898,
+      "pressure": "NORMAL"
+    },
+    "verification": {
+      "status": "CONTRADICTED",
+      "majority": "TRUE",
+      "falseConsensus": false,
+      "votes": 2,
+      "findings": [
+        {
+          "claim": "A heap requires unique keys",
+          "id": "heap_requires_unique_keys",
+          "status": "CONTRADICTED",
+          "source": "https://docs.python.org/3/library/heapq.html",
+          "reason": "Min-heap [1, 3, 2, 3] has two 3s and each parent is at most its children."
+        }
+      ]
+    }
+  },
+  "metrics": {
+    "gcCollections": 0,
+    "gcPauseMs": 0.0,
+    "inferenceCalls": 3,
+    "p50Ms": 5037.165289,
+    "p95Ms": 5306.60423,
+    "p99Ms": 5306.60423,
+    "policyDecisions": 2,
+    "sampledAllocationWeightBytes": 37141808,
+    "skippedDecisions": 0,
+    "successfulCalls": 3,
+    "threadParks": 751,
+    "totalEvents": 796,
+    "virtualThreadPinnedEvents": 0
+  }
+}

@@ -1,0 +1,6 @@
+[
+ {"id":"fmt-01","dataset":"FormatCheck","question":"9 * 5","answerType":"NUMERIC","expectedAnswer":"45"},
+ {"id":"fmt-02","dataset":"FormatCheck","question":"Which data structure follows last-in, first-out?\nA) Queue\nB) Stack\nC) Tree","answerType":"CHOICE","expectedAnswer":"B"},
+ {"id":"fmt-03","dataset":"FormatCheck","question":"There are four chairs in each of five rooms. How many chairs are there altogether?","answerType":"NUMERIC","expectedAnswer":"20"},
+ {"id":"fmt-04","dataset":"FormatCheck","question":"Which of these numbers is divisible by three?\nA) 22\nB) 25\nC) 27","answerType":"CHOICE","expectedAnswer":"C"}
+]

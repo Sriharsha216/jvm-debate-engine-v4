@@ -1,0 +1,6 @@
+# Preserve release bytes across Windows and Linux for checksum verification.
+* -text
+*.jar binary
+*.zip binary
+*.pdf binary
+*.png binary

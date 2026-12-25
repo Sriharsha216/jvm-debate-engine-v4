@@ -1,0 +1,121 @@
+{
+  "question": "12 + 15",
+  "trace": {
+    "id": "88e0aae1-7521-4ea7-b76f-6174d6e45aee",
+    "mode": "LIVE",
+    "policy": "VERIFIED",
+    "type": "NUMERIC",
+    "answer": "12 + 15 = 27\n\nFinal: 27",
+    "key": "27",
+    "status": "EVIDENCE_MATCH",
+    "consensus": "SUPPORTED_AGREEMENT",
+    "evidence": "27",
+    "evidenceSource": "Exact decimal arithmetic",
+    "evidenceStatus": "MATCH",
+    "sameModel": false,
+    "firstUsableMs": 5802,
+    "elapsedMs": 15322,
+    "onTime": true,
+    "reservedTokens": 374,
+    "knownTokens": 54,
+    "allCountsKnown": true,
+    "features": [
+      1.0,
+      0.0,
+      0.014,
+      0.06571428571428571,
+      0.0,
+      0.0473
+    ],
+    "calls": [
+      {
+        "role": "proposer",
+        "model": "qwen2.5:0.5b",
+        "status": "COMPLETE",
+        "text": "12 + 15 = 27\n\nFINAL: 27",
+        "key": "27",
+        "startMs": 126,
+        "durationMs": 5676,
+        "inputTokens": 47,
+        "outputTokens": 17,
+        "reserved": 170,
+        "detail": "stop"
+      },
+      {
+        "role": "independent",
+        "model": "smollm2:360m",
+        "status": "COMPLETE",
+        "text": "12 + 15 = 27\n\nFINAL: 27",
+        "key": "27",
+        "startMs": 5816,
+        "durationMs": 7385,
+        "inputTokens": 55,
+        "outputTokens": 19,
+        "reserved": 102,
+        "detail": "stop"
+      },
+      {
+        "role": "critic",
+        "model": "smollm2:360m",
+        "status": "COMPLETE",
+        "text": "12 + 15 = 27\n\nFinal: 27",
+        "key": "27",
+        "startMs": 5819,
+        "durationMs": 9497,
+        "inputTokens": 78,
+        "outputTokens": 18,
+        "reserved": 102,
+        "detail": "stop"
+      }
+    ],
+    "decisions": [
+      {
+        "role": "proposer",
+        "admitted": true,
+        "reason": "ADMITTED",
+        "forecastMs": 25000.0,
+        "remainingMs": 119928,
+        "utility": 1.0
+      },
+      {
+        "role": "reviews",
+        "admitted": true,
+        "reason": "ADMITTED",
+        "forecastMs": 50000.0,
+        "remainingMs": 114196,
+        "utility": 0.23198333462079362
+      }
+    ],
+    "startResources": {
+      "availableMiB": 9196,
+      "containerMiB": -1,
+      "heapRatio": 0.05105467140674591,
+      "ollamaRssMiB": 29,
+      "systemCpu": 0.0,
+      "pressure": "NORMAL"
+    },
+    "endResources": {
+      "availableMiB": 7471,
+      "containerMiB": -1,
+      "heapRatio": 0.09011717140674591,
+      "ollamaRssMiB": 1755,
+      "systemCpu": 0.20089285714285715,
+      "pressure": "NORMAL"
+    }
+  },
+  "metrics": {
+    "gcCollections": 0,
+    "gcPauseMs": 0.0,
+    "inferenceCalls": 3,
+    "p50Ms": 7384.7677,
+    "p95Ms": 9496.991249,
+    "p99Ms": 9496.991249,
+    "policyDecisions": 2,
+    "sampledAllocationWeightBytes": 41799840,
+    "skippedDecisions": 0,
+    "successfulCalls": 3,
+    "threadParks": 1369,
+    "totalEvents": 1427,
+    "virtualThreadPinnedEvents": 0
+  }
+}

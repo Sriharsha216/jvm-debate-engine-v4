@@ -1,0 +1,22 @@
+[
+ ["A binary min-heap can contain duplicate keys",true],
+ ["Java virtual threads are not daemon threads",false],
+ ["PriorityQueue allows null elements",false],
+ ["All JVM threads share the JVM heap",true],
+ ["ArrayDeque rejects null elements",true],
+ ["HashMap rejects null keys",false],
+ ["Every JVM thread has its own JVM stack",true],
+ ["HashSet rejects null elements",false],
+ ["ArrayList accepts null",true],
+ ["A heap requires unique keys",false],
+ ["HashSet allows null elements",true],
+ ["All JVM threads share one JVM stack",false],
+ ["PriorityQueue rejects null elements",true],
+ ["Each JVM thread has a private JVM heap",false],
+ ["Java virtual threads are daemon threads",true],
+ ["ArrayDeque allows null elements",false],
+ ["HashMap permits a null key",true],
+ ["ArrayList rejects null elements",false],
+ ["This application will always meet its latency target",null],
+ ["Every future JDK will use exactly four worker threads",null]
+]

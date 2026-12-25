@@ -1,0 +1,106 @@
+{
+  "mode": "LIVE",
+  "planRows": 6,
+  "rows": 6,
+  "policies": {
+    "SINGLE": {
+      "n": 2,
+      "meanMs": 2460,
+      "p95Ms": 4421.1,
+      "correct": 1,
+      "valid": 1,
+      "timely": 1,
+      "falseConsensusPairs": 0,
+      "pairedCandidates": 0,
+      "firstCandidateCount": 1,
+      "elapsedMsRescoredByExtraMs": {
+        "0": 1,
+        "1": 1,
+        "5": 1,
+        "10": 1,
+        "20": 1
+      },
+      "stops": {
+        "SINGLE": 1,
+        "INVALID_FORMAT": 1
+      }
+    },
+    "ADAPTIVE": {
+      "n": 2,
+      "meanMs": 10063.5,
+      "p95Ms": 18910.95,
+      "correct": 1,
+      "valid": 2,
+      "timely": 1,
+      "falseConsensusPairs": 0,
+      "pairedCandidates": 0,
+      "firstCandidateCount": 2,
+      "elapsedMsRescoredByExtraMs": {
+        "0": 1,
+        "1": 1,
+        "5": 1,
+        "10": 1,
+        "20": 1
+      },
+      "stops": {
+        "EVIDENCE_MATCH": 1,
+        "RETAINED": 1
+      }
+    },
+    "VERIFIED": {
+      "n": 2,
+      "meanMs": 6024.5,
+      "p95Ms": 6843.95,
+      "correct": 1,
+      "valid": 1,
+      "timely": 1,
+      "falseConsensusPairs": 0,
+      "pairedCandidates": 1,
+      "firstCandidateCount": 1,
+      "elapsedMsRescoredByExtraMs": {
+        "0": 1,
+        "1": 1,
+        "5": 1,
+        "10": 1,
+        "20": 1
+      },
+      "stops": {
+        "EVIDENCE_MATCH": 1,
+        "TRUNCATED": 1
+      }
+    }
+  },
+  "paired": {
+    "ADAPTIVE minus SINGLE": {
+      "blocks": 2,
+      "questions": 2,
+      "fields": [
+        "mean_ms",
+        "accuracy_pp",
+        "timely_pp"
+      ],
+      "delta": [
+        7603.5,
+        0.0,
+        0.0
+      ]
+    },
+    "VERIFIED minus SINGLE": {
+      "blocks": 2,
+      "questions": 2,
+      "fields": [
+        "mean_ms",
+        "accuracy_pp",
+        "timely_pp"
+      ],
+      "delta": [
+        3564.5,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "bootstrapDraws": 5000,
+  "complete": true,
+  "note": "Only matched blocks enter contrasts. Intervals require at least ten distinct questions. Rescoring uses integer milliseconds. Live V4 deadlines use monotonic nanoseconds. A synthetic or smoke run cannot establish effectiveness."
+}

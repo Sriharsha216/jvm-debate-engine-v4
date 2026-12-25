@@ -1,0 +1,1 @@
+{"gcCollections":2,"gcPauseMs":133.59597399999998,"inferenceCalls":27,"p50Ms":2165.882586,"p95Ms":8525.332403,"p99Ms":12615.087183,"policyDecisions":20,"sampledAllocationWeightBytes":90763776,"skippedDecisions":0,"successfulCalls":20,"threadParks":8599,"totalEvents":9071,"virtualThreadPinnedEvents":0}

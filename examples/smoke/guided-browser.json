@@ -1,0 +1,120 @@
+{
+  "query": {
+    "question": "12 + 15",
+    "type": "NUMERIC",
+    "policy": "GUIDED",
+    "model": "qwen2.5:0.5b",
+    "verifier": "smollm2:360m",
+    "reference": "",
+    "source": "",
+    "tokens": 512,
+    "seed": 42,
+    "deadlineMs": 120000
+  },
+  "results": [
+    {
+      "id": "fbcfb160-3a4b-4c2d-b555-3e81f244460e",
+      "mode": "LIVE",
+      "policy": "GUIDED",
+      "type": "NUMERIC",
+      "answer": "FINAL: 27",
+      "key": "27",
+      "status": "EVIDENCE_MATCH",
+      "consensus": "DISAGREEMENT",
+      "evidence": "27",
+      "evidenceSource": "Exact decimal arithmetic",
+      "evidenceStatus": "MATCH",
+      "sameModel": false,
+      "firstUsableMs": 6638,
+      "elapsedMs": 14870,
+      "onTime": true,
+      "reservedTokens": 374,
+      "knownTokens": 48,
+      "allCountsKnown": true,
+      "features": [
+        1,
+        0,
+        0.014,
+        0.025714285714285714,
+        0,
+        0.054391666666666665
+      ],
+      "calls": [
+        {
+          "role": "proposer",
+          "model": "qwen2.5:0.5b",
+          "status": "COMPLETE",
+          "text": "FINAL: 27",
+          "key": "27",
+          "startMs": 111,
+          "durationMs": 6527,
+          "inputTokens": 53,
+          "outputTokens": 11,
+          "reserved": 170,
+          "detail": "JSON response: {\n  \"answer\": 27\n}"
+        },
+        {
+          "role": "independent",
+          "model": "smollm2:360m",
+          "status": "COMPLETE",
+          "text": "FINAL: 37.69804057816701",
+          "key": "37.69804057816701",
+          "startMs": 6646,
+          "durationMs": 8221,
+          "inputTokens": 60,
+          "outputTokens": 26,
+          "reserved": 102,
+          "detail": "JSON response: {\n  \"answer\": 37.69804057816701\n}"
+        },
+        {
+          "role": "critic",
+          "model": "smollm2:360m",
+          "status": "COMPLETE",
+          "text": "FINAL: 27",
+          "key": "27",
+          "startMs": 6647,
+          "durationMs": 7604,
+          "inputTokens": 71,
+          "outputTokens": 11,
+          "reserved": 102,
+          "detail": "JSON response: {\n  \"answer\": 27\n}"
+        }
+      ],
+      "decisions": [
+        {
+          "role": "proposer",
+          "admitted": true,
+          "reason": "ADMITTED",
+          "forecastMs": 25000,
+          "remainingMs": 119931,
+          "utility": 1
+        },
+        {
+          "role": "reviews",
+          "admitted": true,
+          "reason": "ADMITTED",
+          "forecastMs": 25000,
+          "remainingMs": 113360,
+          "utility": 0.282504167954127
+        }
+      ],
+      "startResources": {
+        "availableMiB": 9013,
+        "containerMiB": -1,
+        "heapRatio": 0.07058592140674591,
+        "ollamaRssMiB": 29,
+        "systemCpu": 0.16845878136200718,
+        "pressure": "NORMAL"
+      },
+      "endResources": {
+        "availableMiB": 7217,
+        "containerMiB": -1,
+        "heapRatio": 0.026087671518325806,
+        "ollamaRssMiB": 1826,
+        "systemCpu": 0.21739130434782608,
+        "pressure": "NORMAL"
+      }
+    }
+  ],
+  "time": "04:26 PM"
+}

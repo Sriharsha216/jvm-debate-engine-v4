@@ -1,0 +1,21 @@
+question,expected,proposer,blind,critic,majority,after_gate,unanimous_wrong,status,latency_ms,timely,calls
+A binary min-heap can contain duplicate keys,TRUE,TRUE,,,,,False,UNVERIFIED,7729,True,3
+Java virtual threads are not daemon threads,FALSE,TRUE,,,,,False,UNVERIFIED,4324,True,3
+PriorityQueue allows null elements,FALSE,TRUE,,,,,False,UNVERIFIED,3810,True,3
+All JVM threads share the JVM heap,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,False,VERIFIED,3777,True,3
+ArrayDeque rejects null elements,TRUE,TRUE,,,,,False,UNVERIFIED,3242,True,3
+HashMap rejects null keys,FALSE,TRUE,,,,,False,UNVERIFIED,2999,True,3
+Every JVM thread has its own JVM stack,TRUE,TRUE,,TRUE,TRUE,TRUE,False,VERIFIED,3050,True,3
+HashSet rejects null elements,FALSE,TRUE,,,,,False,UNVERIFIED,4093,True,3
+ArrayList accepts null,TRUE,TRUE,,,,,False,UNVERIFIED,4670,True,3
+A heap requires unique keys,FALSE,TRUE,,,,,False,UNVERIFIED,3684,True,3
+HashSet allows null elements,TRUE,TRUE,,,,,False,UNVERIFIED,3599,True,3
+All JVM threads share one JVM stack,FALSE,TRUE,,TRUE,TRUE,,False,CONTRADICTED,2652,True,3
+PriorityQueue rejects null elements,TRUE,TRUE,,,,,False,UNVERIFIED,2542,True,3
+Each JVM thread has a private JVM heap,FALSE,,,TRUE,,,False,UNVERIFIED,2722,True,3
+Java virtual threads are daemon threads,TRUE,TRUE,,TRUE,TRUE,TRUE,False,VERIFIED,2961,True,3
+ArrayDeque allows null elements,FALSE,TRUE,,,,,False,UNVERIFIED,2916,True,3
+HashMap permits a null key,TRUE,TRUE,,TRUE,TRUE,TRUE,False,VERIFIED,3343,True,3
+ArrayList rejects null elements,FALSE,TRUE,,,,,False,UNVERIFIED,2860,True,3
+This application will always meet its latency target,,TRUE,,TRUE,TRUE,,False,UNVERIFIED,3428,True,3
+Every future JDK will use exactly four worker threads,,TRUE,,TRUE,TRUE,,False,UNVERIFIED,3024,True,3

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "router-demo-1",
+    "dataset": "RoutingPractice",
+    "question": "How many minutes are in two hours?\nReply with the FINAL line only.",
+    "expectedAnswer": "120",
+    "answerType": "NUMERIC"
+  },
+  {
+    "id": "router-demo-2",
+    "dataset": "RoutingPractice",
+    "question": "How many bits are in three bytes with eight bits per byte?\nReply with the FINAL line only.",
+    "expectedAnswer": "24",
+    "answerType": "NUMERIC"
+  },
+  {
+    "id": "router-demo-3",
+    "dataset": "RoutingPractice",
+    "question": "A stack holds five elements. After two pops, how many remain?\nReply with the FINAL line only.",
+    "expectedAnswer": "3",
+    "answerType": "NUMERIC"
+  },
+  {
+    "id": "router-demo-4",
+    "dataset": "RoutingPractice",
+    "question": "What is the smallest two digit prime number?\nReply with the FINAL line only.",
+    "expectedAnswer": "11",
+    "answerType": "NUMERIC"
+  },
+  {
+    "id": "router-demo-5",
+    "dataset": "RoutingPractice",
+    "question": "What is the decimal value of binary 1010?\nReply with the FINAL line only.",
+    "expectedAnswer": "10",
+    "answerType": "NUMERIC"
+  },
+  {
+    "id": "router-demo-6",
+    "dataset": "RoutingPractice",
+    "question": "A tree has eight vertices. How many edges does it have?\nReply with the FINAL line only.",
+    "expectedAnswer": "7",
+    "answerType": "NUMERIC"
+  },
+  {
+    "id": "router-demo-7",
+    "dataset": "RoutingPractice",
+    "question": "How many zeros does one million have in base ten?\nReply with the FINAL line only.",
+    "expectedAnswer": "6",
+    "answerType": "NUMERIC"
+  },
+  {
+    "id": "router-demo-8",
+    "dataset": "RoutingPractice",
+    "question": "What is the greatest common divisor of 12 and 18?\nReply with the FINAL line only.",
+    "expectedAnswer": "6",
+    "answerType": "NUMERIC"
+  },
+  {
+    "id": "router-demo-9",
+    "dataset": "RoutingPractice",
+    "question": "How many days are in February 2024?\nReply with the FINAL line only.",
+    "expectedAnswer": "29",
+    "answerType": "NUMERIC"
+  },
+  {
+    "id": "router-demo-10",
+    "dataset": "RoutingPractice",
+    "question": "One quarter of a century is how many years?\nReply with the FINAL line only.",
+    "expectedAnswer": "25",
+    "answerType": "NUMERIC"
+  },
+  {
+    "id": "router-demo-11",
+    "dataset": "RoutingPractice",
+    "question": "Which is a prime number?\nA) 21\nB) 23\nC) 25\nReply with the FINAL line only.",
+    "expectedAnswer": "B",
+    "answerType": "CHOICE"
+  },
+  {
+    "id": "router-demo-12",
+    "dataset": "RoutingPractice",
+    "question": "Which structure uses FIFO?\nA) Queue\nB) Stack\nC) Set\nReply with the FINAL line only.",
+    "expectedAnswer": "A",
+    "answerType": "CHOICE"
+  },
+  {
+    "id": "router-demo-13",
+    "dataset": "RoutingPractice",
+    "question": "Which Java keyword declares a class?\nA) class\nB) new\nC) def\nReply with the FINAL line only.",
+    "expectedAnswer": "A",
+    "answerType": "CHOICE"
+  },
+  {
+    "id": "router-demo-14",
+    "dataset": "RoutingPractice",
+    "question": "Which is an even number?\nA) 13\nB) 27\nC) 42\nReply with the FINAL line only.",
+    "expectedAnswer": "C",
+    "answerType": "CHOICE"
+  },
+  {
+    "id": "router-demo-15",
+    "dataset": "RoutingPractice",
+    "question": "Which unit measures frequency?\nA) Watt\nB) Hertz\nC) Ohm\nReply with the FINAL line only.",
+    "expectedAnswer": "B",
+    "answerType": "CHOICE"
+  },
+  {
+    "id": "router-demo-16",
+    "dataset": "RoutingPractice",
+    "question": "Which is the smallest fraction?\nA) 1/2\nB) 1/3\nC) 1/4\nReply with the FINAL line only.",
+    "expectedAnswer": "C",
+    "answerType": "CHOICE"
+  },
+  {
+    "id": "router-demo-17",
+    "dataset": "RoutingPractice",
+    "question": "Which is a stable sort in its usual implementation?\nA) Heapsort\nB) Merge sort\nC) Quicksort\nReply with the FINAL line only.",
+    "expectedAnswer": "B",
+    "answerType": "CHOICE"
+  },
+  {
+    "id": "router-demo-18",
+    "dataset": "RoutingPractice",
+    "question": "Which file is Java bytecode?\nA) File.java\nB) File.py\nC) File.class\nReply with the FINAL line only.",
+    "expectedAnswer": "C",
+    "answerType": "CHOICE"
+  },
+  {
+    "id": "router-demo-19",
+    "dataset": "RoutingPractice",
+    "question": "Which fits in a signed 8-bit integer?\nA) -128\nB) 128\nC) 256\nReply with the FINAL line only.",
+    "expectedAnswer": "A",
+    "answerType": "CHOICE"
+  },
+  {
+    "id": "router-demo-20",
+    "dataset": "RoutingPractice",
+    "question": "Which function grows most slowly?\nA) n squared\nB) log n\nC) n\nReply with the FINAL line only.",
+    "expectedAnswer": "B",
+    "answerType": "CHOICE"
+  }
+]

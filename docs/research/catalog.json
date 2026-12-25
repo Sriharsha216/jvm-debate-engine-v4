@@ -1,0 +1,128 @@
+[
+  {
+    "id": "heap_allows_duplicates",
+    "statement": "A binary min-heap can contain duplicate keys",
+    "truth": true,
+    "source": "https://docs.python.org/3/library/heapq.html",
+    "reason": "Min-heap [1, 3, 2, 3] has two 3s and each parent is at most its children."
+  },
+  {
+    "id": "heap_requires_unique_keys",
+    "statement": "A binary min-heap requires unique keys",
+    "truth": false,
+    "source": "https://docs.python.org/3/library/heapq.html",
+    "reason": "Min-heap [1, 3, 2, 3] has two 3s and each parent is at most its children."
+  },
+  {
+    "id": "HashSet.null",
+    "statement": "HashSet allows null elements",
+    "truth": true,
+    "source": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/HashSet.html",
+    "reason": "Java 25 probe: HashSet.add(null) stored a null element."
+  },
+  {
+    "id": "HashSet.noNull",
+    "statement": "HashSet rejects null elements",
+    "truth": false,
+    "source": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/HashSet.html",
+    "reason": "Java 25 probe: HashSet.add(null) stored a null element."
+  },
+  {
+    "id": "PriorityQueue.null",
+    "statement": "PriorityQueue allows null elements",
+    "truth": false,
+    "source": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/PriorityQueue.html",
+    "reason": "Java 25 probe: PriorityQueue.add(null) threw NullPointerException."
+  },
+  {
+    "id": "PriorityQueue.noNull",
+    "statement": "PriorityQueue rejects null elements",
+    "truth": true,
+    "source": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/PriorityQueue.html",
+    "reason": "Java 25 probe: PriorityQueue.add(null) threw NullPointerException."
+  },
+  {
+    "id": "ArrayList.null",
+    "statement": "ArrayList allows null elements",
+    "truth": true,
+    "source": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/ArrayList.html",
+    "reason": "Java 25 probe: ArrayList.add(null) stored a null element."
+  },
+  {
+    "id": "ArrayList.noNull",
+    "statement": "ArrayList rejects null elements",
+    "truth": false,
+    "source": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/ArrayList.html",
+    "reason": "Java 25 probe: ArrayList.add(null) stored a null element."
+  },
+  {
+    "id": "ArrayDeque.null",
+    "statement": "ArrayDeque allows null elements",
+    "truth": false,
+    "source": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/ArrayDeque.html",
+    "reason": "Java 25 probe: ArrayDeque.add(null) threw NullPointerException."
+  },
+  {
+    "id": "ArrayDeque.noNull",
+    "statement": "ArrayDeque rejects null elements",
+    "truth": true,
+    "source": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/ArrayDeque.html",
+    "reason": "Java 25 probe: ArrayDeque.add(null) threw NullPointerException."
+  },
+  {
+    "id": "HashMap.null",
+    "statement": "HashMap permits a null key",
+    "truth": true,
+    "source": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/HashMap.html",
+    "reason": "A new HashMap stores and retrieves a mapping for a null key."
+  },
+  {
+    "id": "HashMap.noNull",
+    "statement": "HashMap rejects null keys",
+    "truth": false,
+    "source": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/HashMap.html",
+    "reason": "A new HashMap stores and retrieves a mapping for a null key."
+  },
+  {
+    "id": "virtual.daemon",
+    "statement": "Java virtual threads are daemon threads",
+    "truth": true,
+    "source": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Thread.html",
+    "reason": "Thread.ofVirtual().unstarted(...).isDaemon() returns true."
+  },
+  {
+    "id": "virtual.nonDaemon",
+    "statement": "Java virtual threads are non-daemon threads",
+    "truth": false,
+    "source": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Thread.html",
+    "reason": "Thread.ofVirtual().unstarted(...).isDaemon() returns true."
+  },
+  {
+    "id": "stack.private",
+    "statement": "Each JVM thread has a private JVM stack",
+    "truth": true,
+    "source": "https://docs.oracle.com/javase/specs/jvms/se25/html/jvms-2.html#jvms-2.5.2",
+    "reason": "JVMS 2.5.2 specifies a private JVM stack for each JVM thread."
+  },
+  {
+    "id": "stack.shared",
+    "statement": "All JVM threads share one JVM stack",
+    "truth": false,
+    "source": "https://docs.oracle.com/javase/specs/jvms/se25/html/jvms-2.html#jvms-2.5.2",
+    "reason": "JVMS 2.5.2 specifies a private JVM stack for each JVM thread."
+  },
+  {
+    "id": "heap.shared",
+    "statement": "The JVM heap is shared by all JVM threads",
+    "truth": true,
+    "source": "https://docs.oracle.com/javase/specs/jvms/se25/html/jvms-2.html#jvms-2.5.3",
+    "reason": "JVMS 2.5.3 specifies a heap shared by JVM threads for instances and arrays."
+  },
+  {
+    "id": "heap.private",
+    "statement": "Each JVM thread has a private JVM heap",
+    "truth": false,
+    "source": "https://docs.oracle.com/javase/specs/jvms/se25/html/jvms-2.html#jvms-2.5.3",
+    "reason": "JVMS 2.5.3 specifies a heap shared by JVM threads for instances and arrays."
+  }
+]

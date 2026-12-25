@@ -1,0 +1,19 @@
+{
+  "settings": {
+    "model": "qwen2.5:0.5b",
+    "verifier": "smollm2:135m",
+    "type": "CLAIM",
+    "policy": "VERIFIED",
+    "deadlineMs": 60000,
+    "tokens": 320,
+    "seed": 42
+  },
+  "jar": "b8d31ebef3c90e676ee521b37c35ebf333fc011ee6d9cab45f9fe6a99e4d7e42",
+  "digests": {
+    "smollm2:135m": "9077fe9d2ae1a4a41a868836b56b8163731a8fe16621397028c2c76f838c6907",
+    "qwen2.5:0.5b": "a8b0c51577010a279d933d14c2a8ab4b268079d44c5c8830c0a93900f1827c67"
+  },
+  "ollama": "0.6.8",
+  "java": "openjdk version \"25.0.5.1\" 2026-11-17 LTS\nOpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)\nOpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode, sharing)\n",
+  "reported_cpus": 9
+}

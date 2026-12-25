@@ -1,0 +1,9 @@
+index,question_id,dataset,strategy,repetition,seed,valid,correct,on_time,timely_correct,false_consensus,latency_ms
+000001,"fmt-04","FormatCheck",GUIDED,1,42,true,false,true,false,false,27046
+000002,"fmt-04","FormatCheck",VERIFIED,1,42,false,false,true,false,false,28977
+000003,"fmt-02","FormatCheck",GUIDED,1,42,true,false,true,false,false,28935
+000004,"fmt-02","FormatCheck",VERIFIED,1,42,false,false,true,false,false,16099
+000005,"fmt-01","FormatCheck",VERIFIED,1,42,false,false,true,false,false,4102
+000006,"fmt-01","FormatCheck",GUIDED,1,42,true,true,true,true,false,4363
+000007,"fmt-03","FormatCheck",GUIDED,1,42,true,true,true,true,false,6478
+000008,"fmt-03","FormatCheck",VERIFIED,1,42,false,false,true,false,false,6836

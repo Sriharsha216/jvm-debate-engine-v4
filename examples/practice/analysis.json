@@ -1,0 +1,84 @@
+{
+  "mode": "LIVE",
+  "planRows": 40,
+  "rows": 40,
+  "policies": {
+    "SINGLE": {
+      "n": 20,
+      "meanMs": 1330.75,
+      "p95Ms": 1996.5,
+      "correct": 0,
+      "valid": 0,
+      "timely": 0,
+      "falseConsensusPairs": 0,
+      "pairedCandidates": 0,
+      "firstCandidateCount": 0,
+      "elapsedMsRescoredByExtraMs": {
+        "0": 0,
+        "1": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+      },
+      "stops": {
+        "INVALID_FORMAT": 20
+      }
+    },
+    "VERIFIED": {
+      "n": 20,
+      "meanMs": 5341.4,
+      "p95Ms": 7092.3,
+      "correct": 3,
+      "valid": 6,
+      "timely": 3,
+      "falseConsensusPairs": 0,
+      "pairedCandidates": 0,
+      "firstCandidateCount": 6,
+      "elapsedMsRescoredByExtraMs": {
+        "0": 3,
+        "1": 3,
+        "5": 3,
+        "10": 3,
+        "20": 3
+      },
+      "stops": {
+        "INVALID_FORMAT": 14,
+        "RETAINED": 3,
+        "SYNTHESIZED": 3
+      }
+    }
+  },
+  "paired": {
+    "VERIFIED minus SINGLE": {
+      "blocks": 20,
+      "questions": 20,
+      "fields": [
+        "mean_ms",
+        "accuracy_pp",
+        "timely_pp"
+      ],
+      "delta": [
+        4010.65,
+        15.0,
+        15.0
+      ],
+      "exploratory95": [
+        [
+          3460.595,
+          4853.6612
+        ],
+        [
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          30.0
+        ]
+      ]
+    }
+  },
+  "bootstrapDraws": 5000,
+  "complete": true,
+  "note": "Only matched blocks enter contrasts. Intervals require at least ten distinct questions. Rescoring uses integer milliseconds. Live V4 deadlines use monotonic nanoseconds. A synthetic or smoke run cannot establish effectiveness."
+}

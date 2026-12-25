@@ -1,0 +1,6 @@
+[
+ {"id":"math-1","dataset":"V4-Sanity","question":"18 + 24","answerType":"NUMERIC","expectedAnswer":"42"},
+ {"id":"choice-1","dataset":"V4-Sanity","question":"Which is the largest number?\nA) 3\nB) 7\nC) 5","answerType":"CHOICE","expectedAnswer":"B"},
+ {"id":"math-2","dataset":"V4-Sanity","question":"A shop sells 3 notebooks for 8 rupees each. What is the total price in rupees?","answerType":"NUMERIC","expectedAnswer":"24"},
+ {"id":"choice-2","dataset":"V4-Sanity","question":"Which sorting algorithm repeatedly selects the smallest remaining element?\nA) Merge sort\nB) Quick sort\nC) Selection sort","answerType":"CHOICE","expectedAnswer":"C"}
+]

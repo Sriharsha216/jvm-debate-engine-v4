@@ -1,0 +1,6 @@
+*
+!dist/
+!dist/jvm-debate-engine-v4.jar
+!datasets/
+!LICENSE
+!third-party/

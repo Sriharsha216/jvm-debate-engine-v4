@@ -1,0 +1,25 @@
+name: Verify JVM Debate V4
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+          cache: maven
+      - run: mvn -B -ntp clean verify
+      - run: |
+          J=target/jvm-debate-engine-v4-4.1.0.jar
+          java --enable-preview -jar "$J" bench --demo --out results/v4/ci --limit 2 --batch 2
+          java --enable-preview -jar "$J" bench --demo --out results/v4/ci --limit 2
+          python3 scripts/v4/analyze.py results/v4/ci
+          python3 -c "import json; assert json.load(open('results/v4/ci/analysis.json'))['complete']"
+      - name: Check packaged assets and process stored traces offline
+        run: |
+          python3 scripts/v4/test_colab.py
+          python3 scripts/v4/audit_evidence.py

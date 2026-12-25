@@ -1,0 +1,12 @@
+[INFO] Building jvm-debate-engine-v4 4.1.0
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.765 s -- in io.jvmdebate.research.ExperimentRecoveryTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.028 s -- in io.jvmdebate.research.PredictorRecoveryTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.113 s -- in io.jvmdebate.research.ResearchValidationTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.024 s -- in io.jvmdebate.AnswerNormalizerTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.669 s -- in io.jvmdebate.client.StreamingOllamaClientTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.226 s -- in io.jvmdebate.v4.ClaimVerifierTest
+[INFO] Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.280 s -- in io.jvmdebate.v4.EngineTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.546 s -- in io.jvmdebate.concurrency.StructuredConcurrencyDebateExecutorTest
+[INFO] Tests run: 71, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+[INFO] Total time:  15.173 s

@@ -1,0 +1,5 @@
+index,question_id,dataset,strategy,repetition,seed,valid,correct,on_time,timely_correct,false_consensus,latency_ms
+000001,"math-1","V4-Sanity",SINGLE,1,42,false,false,true,false,false,39884
+000002,"math-1","V4-Sanity",ADAPTIVE,1,42,false,false,true,false,false,87003
+000003,"math-1","V4-Sanity",V3_ADAPTIVE_DEBATE,1,42,false,false,false,false,false,90175
+000004,"math-1","V4-Sanity",V3_SINGLE_AGENT,1,42,false,false,false,false,false,90029

@@ -1,0 +1,22 @@
+{
+  "run_mode": "LIVE",
+  "requests": 20,
+  "known": 18,
+  "calls": 60,
+  "unanimous_wrong": 0,
+  "median_request_ms": 3292.5,
+  "unknown_abstentions": 2,
+  "on_time": 20,
+  "majority": {
+    "answered": 5,
+    "correct": 4,
+    "wrong": 1,
+    "abstained": 13
+  },
+  "after_gate": {
+    "answered": 4,
+    "correct": 4,
+    "wrong": 0,
+    "abstained": 14
+  }
+}

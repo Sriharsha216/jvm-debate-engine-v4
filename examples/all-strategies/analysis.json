@@ -1,0 +1,278 @@
+{
+  "mode": "LIVE",
+  "planRows": 8,
+  "rows": 8,
+  "policies": {
+    "SINGLE": {
+      "n": 1,
+      "meanMs": 26903,
+      "p95Ms": 26903.0,
+      "correct": 0,
+      "valid": 0,
+      "timely": 0,
+      "falseConsensusPairs": 0,
+      "pairedCandidates": 0,
+      "firstCandidateCount": 0,
+      "elapsedMsRescoredByExtraMs": {
+        "0": 0,
+        "1": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+      },
+      "stops": {
+        "INVALID_FORMAT": 1
+      }
+    },
+    "V3_SINGLE_AGENT": {
+      "n": 1,
+      "meanMs": 11114,
+      "p95Ms": 11114.0,
+      "correct": 1,
+      "valid": 1,
+      "timely": 1,
+      "falseConsensusPairs": 0,
+      "pairedCandidates": 0,
+      "firstCandidateCount": 0,
+      "elapsedMsRescoredByExtraMs": {
+        "0": 1,
+        "1": 1,
+        "5": 1,
+        "10": 1,
+        "20": 1
+      },
+      "stops": {
+        "SINGLE_AGENT_COMPLETE": 1
+      }
+    },
+    "V3_STATIC_THRESHOLD": {
+      "n": 1,
+      "meanMs": 22128,
+      "p95Ms": 22128.0,
+      "correct": 1,
+      "valid": 1,
+      "timely": 1,
+      "falseConsensusPairs": 0,
+      "pairedCandidates": 0,
+      "firstCandidateCount": 0,
+      "elapsedMsRescoredByExtraMs": {
+        "0": 1,
+        "1": 1,
+        "5": 1,
+        "10": 1,
+        "20": 1
+      },
+      "stops": {
+        "IllegalStateException: STATIC_TIME_LIMIT": 1
+      }
+    },
+    "V3_ADAPTIVE_DEBATE": {
+      "n": 1,
+      "meanMs": 21867,
+      "p95Ms": 21867.0,
+      "correct": 1,
+      "valid": 1,
+      "timely": 1,
+      "falseConsensusPairs": 0,
+      "pairedCandidates": 0,
+      "firstCandidateCount": 0,
+      "elapsedMsRescoredByExtraMs": {
+        "0": 1,
+        "1": 1,
+        "5": 1,
+        "10": 1,
+        "20": 1
+      },
+      "stops": {
+        "IllegalStateException: PREDICTIVE_TIME_LIMIT": 1
+      }
+    },
+    "V3_FIXED_DEBATE": {
+      "n": 1,
+      "meanMs": 30028,
+      "p95Ms": 30028.0,
+      "correct": 0,
+      "valid": 0,
+      "timely": 0,
+      "falseConsensusPairs": 0,
+      "pairedCandidates": 0,
+      "firstCandidateCount": 0,
+      "elapsedMsRescoredByExtraMs": {
+        "0": 0,
+        "1": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+      },
+      "stops": {
+        "HttpTimeoutException: request timed out": 1
+      }
+    },
+    "SEQUENTIAL": {
+      "n": 1,
+      "meanMs": 26930,
+      "p95Ms": 26930.0,
+      "correct": 0,
+      "valid": 0,
+      "timely": 0,
+      "falseConsensusPairs": 0,
+      "pairedCandidates": 0,
+      "firstCandidateCount": 0,
+      "elapsedMsRescoredByExtraMs": {
+        "0": 0,
+        "1": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+      },
+      "stops": {
+        "REVIEWS_UNAVAILABLE": 1
+      }
+    },
+    "VERIFIED": {
+      "n": 1,
+      "meanMs": 8866,
+      "p95Ms": 8866.0,
+      "correct": 1,
+      "valid": 1,
+      "timely": 1,
+      "falseConsensusPairs": 0,
+      "pairedCandidates": 0,
+      "firstCandidateCount": 1,
+      "elapsedMsRescoredByExtraMs": {
+        "0": 1,
+        "1": 1,
+        "5": 1,
+        "10": 1,
+        "20": 1
+      },
+      "stops": {
+        "EVIDENCE_MATCH": 1
+      }
+    },
+    "ADAPTIVE": {
+      "n": 1,
+      "meanMs": 5329,
+      "p95Ms": 5329.0,
+      "correct": 0,
+      "valid": 0,
+      "timely": 0,
+      "falseConsensusPairs": 0,
+      "pairedCandidates": 0,
+      "firstCandidateCount": 0,
+      "elapsedMsRescoredByExtraMs": {
+        "0": 0,
+        "1": 0,
+        "5": 0,
+        "10": 0,
+        "20": 0
+      },
+      "stops": {
+        "PREDICTED_TIMEOUT": 1
+      }
+    }
+  },
+  "paired": {
+    "V3_SINGLE_AGENT minus SINGLE": {
+      "blocks": 1,
+      "questions": 1,
+      "fields": [
+        "mean_ms",
+        "accuracy_pp",
+        "timely_pp"
+      ],
+      "delta": [
+        -15789.0,
+        100.0,
+        100.0
+      ]
+    },
+    "V3_STATIC_THRESHOLD minus SINGLE": {
+      "blocks": 1,
+      "questions": 1,
+      "fields": [
+        "mean_ms",
+        "accuracy_pp",
+        "timely_pp"
+      ],
+      "delta": [
+        -4775.0,
+        100.0,
+        100.0
+      ]
+    },
+    "V3_ADAPTIVE_DEBATE minus SINGLE": {
+      "blocks": 1,
+      "questions": 1,
+      "fields": [
+        "mean_ms",
+        "accuracy_pp",
+        "timely_pp"
+      ],
+      "delta": [
+        -5036.0,
+        100.0,
+        100.0
+      ]
+    },
+    "V3_FIXED_DEBATE minus SINGLE": {
+      "blocks": 1,
+      "questions": 1,
+      "fields": [
+        "mean_ms",
+        "accuracy_pp",
+        "timely_pp"
+      ],
+      "delta": [
+        3125.0,
+        0.0,
+        0.0
+      ]
+    },
+    "SEQUENTIAL minus SINGLE": {
+      "blocks": 1,
+      "questions": 1,
+      "fields": [
+        "mean_ms",
+        "accuracy_pp",
+        "timely_pp"
+      ],
+      "delta": [
+        27.0,
+        0.0,
+        0.0
+      ]
+    },
+    "VERIFIED minus SINGLE": {
+      "blocks": 1,
+      "questions": 1,
+      "fields": [
+        "mean_ms",
+        "accuracy_pp",
+        "timely_pp"
+      ],
+      "delta": [
+        -18037.0,
+        100.0,
+        100.0
+      ]
+    },
+    "ADAPTIVE minus SINGLE": {
+      "blocks": 1,
+      "questions": 1,
+      "fields": [
+        "mean_ms",
+        "accuracy_pp",
+        "timely_pp"
+      ],
+      "delta": [
+        -21574.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "bootstrapDraws": 5000,
+  "complete": true,
+  "note": "Only matched blocks enter contrasts. Intervals require at least ten distinct questions. Rescoring uses integer milliseconds. Live V4 deadlines use monotonic nanoseconds. A synthetic or smoke run cannot establish effectiveness."
+}

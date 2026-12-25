@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JVM Debate Engine · V4</title>
+<link rel="stylesheet" href="/styles.css">
+<script defer src="/app.js"></script>
+</head>
+<body>
+<header><div class="frame top">
+<div class="brand"><svg width="33" height="34" viewBox="0 0 36 36" aria-hidden="true"><path d="M3 9 18 1 33 9v17l-15 9L3 26z" fill="#1fe3b2"/><path d="m4 9 14 9 14-9M18 18v16M11 5l14 9v9l-7 4-7-4v-9L25 5" stroke="#102b32" stroke-width="2.8" fill="none"/></svg>JVM Debate Engine <span>v4</span></div>
+<div class="topright"><span id="mode">Connecting</span><button class="quiet" id="refresh" title="Refresh models and telemetry" aria-label="Refresh models and telemetry">↻</button></div>
+</div></header>
+<main class="frame">
+<section class="intro"><div><div class="eyebrow">INFERENCE LAB</div>
+<h1>Debate workspace</h1></div><div class="monitor"><div><small>Available RAM</small><b id="ram">—</b></div><div><small>JVM heap</small><b id="heap">—</b></div><div><small>Inference slots</small><b id="slots">—</b></div></div></section>
+<div id="banner" hidden></div>
+<div class="grid">
+<form id="setup" class="card">
+<div class="heading"><h2>Configure a run</h2><button type="button" id="reset" class="link">Reset</button></div>
+<label for="question">Question</label>
+<textarea id="question" maxlength="3500" required>18 + 24</textarea>
+<div class="samples"><button type="button" data-example="0">Arithmetic</button><button type="button" data-example="1">Multiple choice</button><button type="button" data-example="2">Open question</button><button type="button" data-example="3">Heap claim</button></div>
+<label id="catalogLabel" hidden>Supported claims<select id="catalog"><option value="">Choose a statement…</option></select></label>
+<div class="pair">
+<label>Answer format<select id="type"><option value="NUMERIC">Number</option><option value="CHOICE">Choice letter</option><option value="CLAIM">True or false</option><option value="TEXT">Free text</option></select></label>
+<label>Strategy<select id="policy"><option value="ADAPTIVE">Adaptive</option><option value="VERIFIED">Full verification</option><option value="GUIDED">Guided JSON</option><option value="SEQUENTIAL">Sequential</option><option value="SINGLE">Single agent</option><option value="LEARNED" disabled>Learned router</option></select></label>
+<label>Primary model<select id="model" required></select></label>
+<label>Review model<select id="verifier" required></select></label>
+</div>
+<p class="hint" id="explain"></p>
+<details id="limits"><summary>Budget &amp; evidence</summary>
+<div class="pair"><label>Deadline (s)<input type="number" id="seconds" min="1" max="600" value="60" required></label>
+<label>Output tokens<input id="tokens" type="number" min="32" max="2048" required value="1024"></label>
+<label>Seed<input id="seed" type="number" min="0" max="2147483647" value="42" required></label>
+<label>Reference answer<input id="reference" maxlength="100" placeholder="Optional"></label></div>
+<label>Source of reference<input id="source" maxlength="200" placeholder="e.g. textbook, p. 31"></label>
+<p class="hint">References are withheld from model prompts. Exact arithmetic takes priority. A supplied reference is only as reliable as its source.</p></details>
+<button class="go" id="ask" disabled>Run debate <span>↗</span></button>
+<button class="compare" type="button" id="compare" disabled>Compare three strategies</button>
+</form>
+<section class="card trace" aria-live="polite">
+<div class="heading"><h2>Execution trace</h2><button class="link" id="download" disabled>Export JSON ↓</button></div>
+<div class="metrics"><div><small>Elapsed</small><b id="elapsed">—</b></div><div><small>First candidate</small><b id="first">—</b></div><div><small>Output tokens</small><b id="usage">—</b></div></div>
+<div id="comparison" hidden></div>
+<div id="result" class="answer"><small>Ready for a question</small><p>Choose your models and run a debate to inspect the answer, evidence and timing.</p></div>
+<div id="evidenceChecks"></div>
+<div class="heading"><h3>Agent timeline</h3><span class="muted" id="count">Planned roles</span></div>
+<div id="roles"></div>
+<div id="policylog"></div>
+</section>
+</div>
+<section class="card history"><div class="heading"><h2>Session history</h2><button type="button" id="clear" class="link">Clear</button></div>
+<div id="history"><p class="muted">Runs stay in this tab until you refresh or clear them.</p></div></section>
+<footer>JVM Debate Engine · Sri Harsha Nunna <span>Java 25 &nbsp; / &nbsp; Local inference</span></footer>
+</main>
+</body></html>
