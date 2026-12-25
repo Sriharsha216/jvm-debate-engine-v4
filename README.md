@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 # JVM Debate Engine
 
@@ -6,6 +6,13 @@
 
 `Version 4.0` · `Java 25` · `Local AI Inference`
 
+
+![Java](https://img.shields.io/badge/Java-25-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JVM](https://img.shields.io/badge/JVM-Virtual%20Threads-007396?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-Local%20AI-222222?style=flat-square&logo=ollama)
+![Maven](https://img.shields.io/badge/Maven-Build-C71A36?style=flat-square&logo=apachemaven)
+![License](https://img.shields.io/badge/License-MIT-2EA44F?style=flat-square)
+[![Build](https://github.com/Sriharsha216/jvm-debate-engine-v4/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/Sriharsha216/jvm-debate-engine-v4/actions/workflows/verify.yml)
 </div>
 
 ---

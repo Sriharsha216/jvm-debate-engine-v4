@@ -14,7 +14,7 @@ jobs:
           cache: maven
       - run: mvn -B -ntp clean verify
       - run: |
-          J=target/jvm-debate-engine-v4-4.1.0.jar
+          J=target/jvm-debate-engine-v4-4.0.0.jar
           java --enable-preview -jar "$J" bench --demo --out results/v4/ci --limit 2 --batch 2
           java --enable-preview -jar "$J" bench --demo --out results/v4/ci --limit 2
           python3 scripts/v4/analyze.py results/v4/ci
